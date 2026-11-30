@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 326" width="100%" height="326" role="img" aria-label="Open Source Contribution Dashboard for DevByPurva">
+  <defs>
+    <linearGradient id="dash-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0014" />
+      <stop offset="55%" stop-color="#17052B" />
+      <stop offset="100%" stop-color="#28094A" />
+    </linearGradient>
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E0B36" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#130524" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="header-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#C4B5FD" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .dash-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      fill: #F5F3FF;
+    }
+    .dash-sub {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      fill: #A78BFA;
+    }
+    .card-label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      fill: #C4B5FD;
+    }
+    .card-value {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 28px;
+      font-weight: 700;
+      fill: #FAF5FF;
+    }
+    .footer-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      fill: #9CA3AF;
+    }
+    .card-group {
+      opacity: 1;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .card-group {
+        animation: cardFadeIn 0.55s ease-out both;
+      }
+      .pulse-dot {
+        animation: pulse 2.4s ease-in-out infinite;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .card-group, .pulse-dot {
+        animation: none;
+        opacity: 1;
+      }
+    }
+    @keyframes cardFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+  </style>
+
+  <!-- Main Container -->
+  <rect x="1" y="1" width="898" height="324" rx="16" ry="16" fill="url(#dash-bg)" stroke="#7C3AED" stroke-opacity="0.5" stroke-width="1.5" />
+
+  <!-- Header -->
+  <circle cx="34" cy="34" r="5" fill="#A78BFA" class="pulse-dot" />
+  <text x="50" y="39" class="dash-title">Open Source Contribution Dashboard</text>
+  <text x="874" y="38" text-anchor="end" class="dash-sub">PUBLIC EXTERNAL REPOS · @DEVBYPURVA</text>
+  <line x1="26" y1="56" x2="874" y2="56" stroke="url(#header-line)" stroke-width="1" />
+
+  <!-- Metric Cards -->
+  <g class="card-group" style="animation-delay: 0.00s;">
+    <rect x="26" y="74" width="200" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="26" y="88" width="3" height="68" rx="1.5" fill="#A78BFA" />
+    <g transform="translate(44, 92) scale(1.1)" fill="#A78BFA">
+      <path d="M5 3.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm0 2.122a2.25 2.25 0 1 0-1.5 0v.878A2.25 2.25 0 0 0 5.75 8.5h1.5v2.128a2.251 2.251 0 1 0 1.5 0V8.5h1.5a2.25 2.25 0 0 0 2.25-2.25v-.878a2.25 2.25 0 1 0-1.5 0v.878a.75.75 0 0 1-.75.75h-4.5A.75.75 0 0 1 5 6.25v-.878Zm3.75 7.378a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm3-8.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z"/>
+    </g>
+    <text x="70" y="105" class="card-label">Repositories Forked</text>
+    <text x="44" y="148" class="card-value">4</text>
+  </g>
+  <g class="card-group" style="animation-delay: 0.08s;">
+    <rect x="242" y="74" width="200" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#C084FC" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="242" y="88" width="3" height="68" rx="1.5" fill="#C084FC" />
+    <g transform="translate(260, 92) scale(1.1)" fill="#C084FC">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z"/>
+    </g>
+    <text x="286" y="105" class="card-label">Pull Requests Raised</text>
+    <text x="260" y="148" class="card-value">4</text>
+  </g>
+  <g class="card-group" style="animation-delay: 0.16s;">
+    <rect x="458" y="74" width="200" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="458" y="88" width="3" height="68" rx="1.5" fill="#34D399" />
+    <g transform="translate(476, 92) scale(1.1)" fill="#34D399">
+      <path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
+    </g>
+    <text x="502" y="105" class="card-label">Pull Requests Merged</text>
+    <text x="476" y="148" class="card-value">3</text>
+  </g>
+  <g class="card-group" style="animation-delay: 0.24s;">
+    <rect x="674" y="74" width="200" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="674" y="88" width="3" height="68" rx="1.5" fill="#FBBF24" />
+    <g transform="translate(692, 92) scale(1.1)" fill="#FBBF24">
+      <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
+    </g>
+    <text x="718" y="105" class="card-label">Open Pull Requests</text>
+    <text x="692" y="148" class="card-value">1</text>
+  </g>
+  <g class="card-group" style="animation-delay: 0.32s;">
+    <rect x="26" y="186" width="272" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#F472B6" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="26" y="200" width="3" height="68" rx="1.5" fill="#F472B6" />
+    <g transform="translate(44, 204) scale(1.1)" fill="#F472B6">
+      <path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm9 3a1 1 0 1 1-2 0 1 1 0 0 1 2 0Zm-.25-6.25a.75.75 0 0 0-1.5 0v3.5a.75.75 0 0 0 1.5 0v-3.5Z"/>
+    </g>
+    <text x="70" y="217" class="card-label">Issues Opened</text>
+    <text x="44" y="260" class="card-value">0</text>
+  </g>
+  <g class="card-group" style="animation-delay: 0.40s;">
+    <rect x="314" y="186" width="272" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="314" y="200" width="3" height="68" rx="1.5" fill="#38BDF8" />
+    <g transform="translate(332, 204) scale(1.1)" fill="#38BDF8">
+      <path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+    </g>
+    <text x="358" y="217" class="card-label">External Projects</text>
+    <text x="332" y="260" class="card-value">3</text>
+  </g>
+  <g class="card-group" style="animation-delay: 0.48s;">
+    <rect x="602" y="186" width="272" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#E879F9" stroke-opacity="0.35" stroke-width="1.2" />
+    <rect x="602" y="200" width="3" height="68" rx="1.5" fill="#E879F9" />
+    <g transform="translate(620, 204) scale(1.1)" fill="#E879F9">
+      <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+    </g>
+    <text x="646" y="217" class="card-label">PR Merge Rate</text>
+    <text x="620" y="260" class="card-value">75.0%</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="26" y="306" class="footer-text">Public external repositories only (own repositories excluded)</text>
+  <text x="874" y="306" text-anchor="end" class="footer-text">Last updated: 2026-11-30 UTC</text>
+</svg>
