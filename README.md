@@ -1,22 +1,6 @@
 <div align="center">
-
-<!-- Hero Banner -->
-<img src="./assets/banner.svg" alt="Purva — Building intelligent systems at the intersection of AI, software engineering, and cybersecurity." width="100%" />
-
-<br /><br />
-
-<!-- Animated Typing Introduction (Light & Dark Mode Compatible) -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=C4B5FD&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Agentic+AI+%26+Applied+Machine+Learning;Cybersecurity+%26+Post-Quantum+Cryptography;Scalable+Backend+%26+Full-Stack+Engineering;Open+Source+Contributor+%E2%80%A2+Incoming+SWE+%40+Barclays" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=6D28D9&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Agentic+AI+%26+Applied+Machine+Learning;Cybersecurity+%26+Post-Quantum+Cryptography;Scalable+Backend+%26+Full-Stack+Engineering;Open+Source+Contributor+%E2%80%A2+Incoming+SWE+%40+Barclays" />
-  <img alt="Typing Introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&multiline=false&width=720&height=42&lines=Agentic+AI+%26+Applied+Machine+Learning;Cybersecurity+%26+Post-Quantum+Cryptography;Scalable+Backend+%26+Full-Stack+Engineering;Open+Source+Contributor+%E2%80%A2+Incoming+SWE+%40+Barclays" />
-</picture>
-
+  <img src="./assets/banner.svg" alt="Purva — Chill coding sloth hanging on a branch with a glowing laptop" width="100%" />
 </div>
-
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## About Me
 
@@ -24,95 +8,17 @@ I'm a Computer Engineering undergraduate at **MKSSS's Cummins College of Enginee
 
 My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, and **applied machine learning**. I enjoy exploring emerging technologies, contributing to open source, and turning complex problems into meaningful products.
 
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
-
 ## Technical Skills
 
-**Programming Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-1E1033?style=flat-square&logo=python&logoColor=A78BFA" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-1E1033?style=flat-square&logo=openjdk&logoColor=A78BFA" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-1E1033?style=flat-square&logo=cplusplus&logoColor=A78BFA" alt="C++" />
-  <img src="https://img.shields.io/badge/JavaScript-1E1033?style=flat-square&logo=javascript&logoColor=A78BFA" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-1E1033?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/SQL-1E1033?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="SQL" />
-</p>
-
-**Artificial Intelligence & Machine Learning**
-
-<p>
-  <img src="https://img.shields.io/badge/TensorFlow-1E1033?style=flat-square&logo=tensorflow&logoColor=C4B5FD" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-1E1033?style=flat-square&logo=pytorch&logoColor=C4B5FD" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Scikit--learn-1E1033?style=flat-square&logo=scikitlearn&logoColor=C4B5FD" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-1E1033?style=flat-square&logo=pandas&logoColor=C4B5FD" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-1E1033?style=flat-square&logo=numpy&logoColor=C4B5FD" alt="NumPy" />
-  <img src="https://img.shields.io/badge/OpenCV-1E1033?style=flat-square&logo=opencv&logoColor=C4B5FD" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/Sentence_Transformers-7C3AED?style=flat-square" alt="Sentence Transformers" />
-  <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="RAG" />
-  <img src="https://img.shields.io/badge/LLMs-7C3AED?style=flat-square" alt="LLMs" />
-</p>
-
-**Backend Engineering**
-
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-1E1033?style=flat-square&logo=springboot&logoColor=A78BFA" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/FastAPI-1E1033?style=flat-square&logo=fastapi&logoColor=A78BFA" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-1E1033?style=flat-square&logo=flask&logoColor=A78BFA" alt="Flask" />
-  <img src="https://img.shields.io/badge/Django-1E1033?style=flat-square&logo=django&logoColor=A78BFA" alt="Django" />
-  <img src="https://img.shields.io/badge/Node.js-1E1033?style=flat-square&logo=nodedotjs&logoColor=A78BFA" alt="Node.js" />
-  <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=flat-square" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/WebSockets-7C3AED?style=flat-square" alt="WebSockets" />
-</p>
-
-**Frontend & Mobile Development**
-
-<p>
-  <img src="https://img.shields.io/badge/React-1E1033?style=flat-square&logo=react&logoColor=C4B5FD" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-1E1033?style=flat-square&logo=nextdotjs&logoColor=C4B5FD" alt="Next.js" />
-  <img src="https://img.shields.io/badge/HTML5-1E1033?style=flat-square&logo=html5&logoColor=C4B5FD" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1E1033?style=flat-square&logo=css3&logoColor=C4B5FD" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-1E1033?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Flutter-1E1033?style=flat-square&logo=flutter&logoColor=C4B5FD" alt="Flutter" />
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-1E1033?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-1E1033?style=flat-square&logo=mysql&logoColor=A78BFA" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-1E1033?style=flat-square&logo=sqlite&logoColor=A78BFA" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MongoDB-1E1033?style=flat-square&logo=mongodb&logoColor=A78BFA" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Firebase-1E1033?style=flat-square&logo=firebase&logoColor=A78BFA" alt="Firebase" />
-  <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=flat-square" alt="ChromaDB" />
-</p>
-
-**DevOps & Cloud**
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-1E1033?style=flat-square&logo=docker&logoColor=C4B5FD" alt="Docker" />
-  <img src="https://img.shields.io/badge/Jenkins-1E1033?style=flat-square&logo=jenkins&logoColor=C4B5FD" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-1E1033?style=flat-square&logo=githubactions&logoColor=C4B5FD" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/AWS-1E1033?style=flat-square&logo=amazonwebservices&logoColor=C4B5FD" alt="AWS" />
-  <img src="https://img.shields.io/badge/Render-1E1033?style=flat-square&logo=render&logoColor=C4B5FD" alt="Render" />
-  <img src="https://img.shields.io/badge/Linux-1E1033?style=flat-square&logo=linux&logoColor=C4B5FD" alt="Linux" />
-</p>
-
-**Developer Tools & Testing**
-
-<p>
-  <img src="https://img.shields.io/badge/Git-1E1033?style=flat-square&logo=git&logoColor=A78BFA" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-1E1033?style=flat-square&logo=github&logoColor=A78BFA" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-1E1033?style=flat-square&logo=visualstudiocode&logoColor=A78BFA" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Pytest-1E1033?style=flat-square&logo=pytest&logoColor=A78BFA" alt="Pytest" />
-  <img src="https://img.shields.io/badge/Selenium-1E1033?style=flat-square&logo=selenium&logoColor=A78BFA" alt="Selenium" />
-</p>
-
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
+| Domain | Technologies |
+|---|---|
+| **Languages** | <img src="https://img.shields.io/badge/Python-1E1033?style=flat-square&logo=python&logoColor=A78BFA" alt="Python" /> <img src="https://img.shields.io/badge/Java-1E1033?style=flat-square&logo=openjdk&logoColor=A78BFA" alt="Java" /> <img src="https://img.shields.io/badge/C%2B%2B-1E1033?style=flat-square&logo=cplusplus&logoColor=A78BFA" alt="C++" /> <img src="https://img.shields.io/badge/JavaScript-1E1033?style=flat-square&logo=javascript&logoColor=A78BFA" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-1E1033?style=flat-square&logo=typescript&logoColor=A78BFA" alt="TypeScript" /> <img src="https://img.shields.io/badge/SQL-1E1033?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="SQL" /> |
+| **AI & ML** | <img src="https://img.shields.io/badge/TensorFlow-1E1033?style=flat-square&logo=tensorflow&logoColor=C4B5FD" alt="TensorFlow" /> <img src="https://img.shields.io/badge/PyTorch-1E1033?style=flat-square&logo=pytorch&logoColor=C4B5FD" alt="PyTorch" /> <img src="https://img.shields.io/badge/Scikit--learn-1E1033?style=flat-square&logo=scikitlearn&logoColor=C4B5FD" alt="Scikit-learn" /> <img src="https://img.shields.io/badge/Pandas-1E1033?style=flat-square&logo=pandas&logoColor=C4B5FD" alt="Pandas" /> <img src="https://img.shields.io/badge/NumPy-1E1033?style=flat-square&logo=numpy&logoColor=C4B5FD" alt="NumPy" /> <img src="https://img.shields.io/badge/OpenCV-1E1033?style=flat-square&logo=opencv&logoColor=C4B5FD" alt="OpenCV" /> <img src="https://img.shields.io/badge/Sentence_Transformers-7C3AED?style=flat-square" alt="Sentence Transformers" /> <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/LLMs-7C3AED?style=flat-square" alt="LLMs" /> |
+| **Backend** | <img src="https://img.shields.io/badge/Spring_Boot-1E1033?style=flat-square&logo=springboot&logoColor=A78BFA" alt="Spring Boot" /> <img src="https://img.shields.io/badge/FastAPI-1E1033?style=flat-square&logo=fastapi&logoColor=A78BFA" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-1E1033?style=flat-square&logo=flask&logoColor=A78BFA" alt="Flask" /> <img src="https://img.shields.io/badge/Django-1E1033?style=flat-square&logo=django&logoColor=A78BFA" alt="Django" /> <img src="https://img.shields.io/badge/Node.js-1E1033?style=flat-square&logo=nodedotjs&logoColor=A78BFA" alt="Node.js" /> <img src="https://img.shields.io/badge/REST_APIs-7C3AED?style=flat-square" alt="REST APIs" /> <img src="https://img.shields.io/badge/WebSockets-7C3AED?style=flat-square" alt="WebSockets" /> |
+| **Frontend & Mobile** | <img src="https://img.shields.io/badge/React-1E1033?style=flat-square&logo=react&logoColor=C4B5FD" alt="React" /> <img src="https://img.shields.io/badge/Next.js-1E1033?style=flat-square&logo=nextdotjs&logoColor=C4B5FD" alt="Next.js" /> <img src="https://img.shields.io/badge/HTML5-1E1033?style=flat-square&logo=html5&logoColor=C4B5FD" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1E1033?style=flat-square&logo=css3&logoColor=C4B5FD" alt="CSS3" /> <img src="https://img.shields.io/badge/Tailwind_CSS-1E1033?style=flat-square&logo=tailwindcss&logoColor=C4B5FD" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Flutter-1E1033?style=flat-square&logo=flutter&logoColor=C4B5FD" alt="Flutter" /> |
+| **Databases** | <img src="https://img.shields.io/badge/PostgreSQL-1E1033?style=flat-square&logo=postgresql&logoColor=A78BFA" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-1E1033?style=flat-square&logo=mysql&logoColor=A78BFA" alt="MySQL" /> <img src="https://img.shields.io/badge/SQLite-1E1033?style=flat-square&logo=sqlite&logoColor=A78BFA" alt="SQLite" /> <img src="https://img.shields.io/badge/MongoDB-1E1033?style=flat-square&logo=mongodb&logoColor=A78BFA" alt="MongoDB" /> <img src="https://img.shields.io/badge/Firebase-1E1033?style=flat-square&logo=firebase&logoColor=A78BFA" alt="Firebase" /> <img src="https://img.shields.io/badge/ChromaDB-7C3AED?style=flat-square" alt="ChromaDB" /> |
+| **DevOps & Cloud** | <img src="https://img.shields.io/badge/Docker-1E1033?style=flat-square&logo=docker&logoColor=C4B5FD" alt="Docker" /> <img src="https://img.shields.io/badge/Jenkins-1E1033?style=flat-square&logo=jenkins&logoColor=C4B5FD" alt="Jenkins" /> <img src="https://img.shields.io/badge/GitHub_Actions-1E1033?style=flat-square&logo=githubactions&logoColor=C4B5FD" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/AWS-1E1033?style=flat-square&logo=amazonwebservices&logoColor=C4B5FD" alt="AWS" /> <img src="https://img.shields.io/badge/Render-1E1033?style=flat-square&logo=render&logoColor=C4B5FD" alt="Render" /> <img src="https://img.shields.io/badge/Linux-1E1033?style=flat-square&logo=linux&logoColor=C4B5FD" alt="Linux" /> |
+| **Tools & Testing** | <img src="https://img.shields.io/badge/Git-1E1033?style=flat-square&logo=git&logoColor=A78BFA" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-1E1033?style=flat-square&logo=github&logoColor=A78BFA" alt="GitHub" /> <img src="https://img.shields.io/badge/VS_Code-1E1033?style=flat-square&logo=visualstudiocode&logoColor=A78BFA" alt="VS Code" /> <img src="https://img.shields.io/badge/Pytest-1E1033?style=flat-square&logo=pytest&logoColor=A78BFA" alt="Pytest" /> <img src="https://img.shields.io/badge/Selenium-1E1033?style=flat-square&logo=selenium&logoColor=A78BFA" alt="Selenium" /> |
 
 ## Featured Projects
 
@@ -175,7 +81,6 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 
 <details>
 <summary><strong>Other Projects</strong> (7 more)</summary>
-<br />
 
 | Project | Summary | Link |
 |---|---|---|
@@ -189,11 +94,7 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 
 </details>
 
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
-
-## Open Source Contribution Dashboard
+## Open Source
 
 > **Philosophy:** *Understand deeply. Build thoughtfully. Test thoroughly. Contribute consistently.*<br />
 > **Personal Goal:** One meaningful merged pull request every week.
@@ -202,10 +103,6 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
   <img src="./assets/oss-dashboard.svg" alt="Open Source Contribution Dashboard for DevByPurva" width="100%" />
 </div>
 
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
-
 ## GitHub Statistics & Contribution Activity
 
 <div align="center">
@@ -213,44 +110,27 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=default&hide_border=true&title_color=6D28D9&icon_color=7C3AED&text_color=1F2937" />
-  <img width="48%" alt="DevByPurva GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB" />
-</picture>
-<picture>
+  <img width="48%" align="top" alt="DevByPurva GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB" />
+</picture><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&text_color=E5E7EB" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=default&hide_border=true&title_color=6D28D9&text_color=1F2937" />
-  <img width="48%" alt="DevByPurva Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&text_color=E5E7EB" />
+  <img width="48%" align="top" alt="DevByPurva Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&text_color=E5E7EB" />
 </picture>
-
-<br /><br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DevByPurva&theme=midnight-purple&hide_border=true&background=0D0014&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DevByPurva&theme=default&hide_border=true&ring=7C3AED&fire=6D28D9&currStreakLabel=6D28D9&sideLabels=4B5563" />
-  <img width="68%" alt="DevByPurva GitHub Streak" src="https://streak-stats.demolab.com?user=DevByPurva&theme=midnight-purple&hide_border=true&background=0D0014&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF" />
+  <img width="54%" alt="DevByPurva GitHub Streak" src="https://streak-stats.demolab.com?user=DevByPurva&theme=midnight-purple&hide_border=true&background=0D0014&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF" />
 </picture>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DevByPurva&bg_color=0D0014&color=C4B5FD&line=A78BFA&point=E9D5FF&area=true&area_color=7C3AED&hide_border=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=DevByPurva&bg_color=FFFFFF&color=4C1D95&line=7C3AED&point=5B21B6&area=true&area_color=C4B5FD&hide_border=true" />
-  <img width="100%" alt="DevByPurva Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=DevByPurva&bg_color=0D0014&color=C4B5FD&line=A78BFA&point=E9D5FF&area=true&area_color=7C3AED&hide_border=true" />
-</picture>
-
-<br /><br />
 
 <!-- Contribution Snake Animation (generated via .github/workflows/snake.yml onto the output branch) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevByPurva/DevByPurva/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevByPurva/DevByPurva/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/DevByPurva/DevByPurva/output/github-contribution-grid-snake-dark.svg" />
+  <img width="100%" alt="GitHub Contribution Grid Snake" src="https://raw.githubusercontent.com/DevByPurva/DevByPurva/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
-
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Currently Exploring
 
@@ -259,10 +139,6 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 - **Scalable backend engineering**, distributed systems, and system design.
 - **Cloud-native development**, DevSecOps, and CI/CD automation.
 - **Open-source development** and **GSoC 2027** preparation.
-
-<br />
-
-<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Connect With Me
 
