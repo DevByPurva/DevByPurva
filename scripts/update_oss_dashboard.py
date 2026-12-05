@@ -30,102 +30,35 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from github_client import (
+    API_BASE,
+    MAX_RATE_LIMIT_WAIT_SECONDS,
+    GitHubAPIError,
+    atomic_write_text,
+    build_headers as _shared_build_headers,
+    compute_rate_limit_wait as _compute_rate_limit_wait,
+    parse_next_link as _parse_next_link,
+    request_json as _shared_request_json,
+)
+
 USERNAME = os.environ.get("GITHUB_USERNAME", "DevByPurva")
-API_BASE = "https://api.github.com"
 REPO_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_PATH = REPO_ROOT / "assets" / "oss-dashboard.svg"
-MAX_RATE_LIMIT_WAIT_SECONDS = 60
 SEARCH_MAX_PAGES = 10  # GitHub Search API caps results at 1,000 (10 x 100)
 SEARCH_MAX_RESULTS = 1000
 
 
-class GitHubAPIError(RuntimeError):
-    """Raised when a GitHub API request fails or returns unusable data."""
-
-
 def _build_headers() -> dict[str, str]:
-    headers = {
-        "Accept": "application/vnd.github+json",
-        "User-Agent": f"{USERNAME}-oss-dashboard",
-        "X-GitHub-Api-Version": "2022-11-28",
-    }
-    token = os.environ.get("GITHUB_TOKEN", "").strip()
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    return headers
-
-
-def _compute_rate_limit_wait(headers: dict[str, str]) -> int | None:
-    """
-    Determine wait duration in seconds from GitHub rate-limit headers.
-    Returns None if no explicit wait duration is indicated.
-    Raises GitHubAPIError if the required wait exceeds MAX_RATE_LIMIT_WAIT_SECONDS.
-    """
-    retry_after = headers.get("retry-after")
-    if retry_after and retry_after.strip().isdigit():
-        wait_s = max(1, int(retry_after.strip()))
-    else:
-        remaining = headers.get("x-ratelimit-remaining")
-        reset_ts = headers.get("x-ratelimit-reset")
-        if remaining == "0" and reset_ts and reset_ts.strip().isdigit():
-            wait_s = max(1, int(reset_ts.strip()) - int(time.time()) + 1)
-        else:
-            return None
-
-    if wait_s > MAX_RATE_LIMIT_WAIT_SECONDS:
-        raise GitHubAPIError(
-            f"GitHub API rate limit wait ({wait_s}s) exceeds maximum allowed "
-            f"({MAX_RATE_LIMIT_WAIT_SECONDS}s)"
-        )
-    return wait_s
+    return _shared_build_headers(USERNAME)
 
 
 def _request_json(url: str, max_retries: int = 3) -> tuple[Any, dict[str, str]]:
-    """Perform a GET request with rate-limit awareness and retries."""
-    headers = _build_headers()
-    for attempt in range(max_retries):
-        req = urllib.request.Request(url, headers=headers)
-        try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
-                body = json.loads(resp.read().decode("utf-8"))
-                resp_headers = {k.lower(): v for k, v in resp.headers.items()}
-                return body, resp_headers
-        except urllib.error.HTTPError as exc:
-            resp_headers = (
-                {k.lower(): v for k, v in exc.headers.items()} if exc.headers else {}
-            )
-            status = exc.code
-
-            if status in (403, 429) and attempt < max_retries - 1:
-                rate_wait = _compute_rate_limit_wait(resp_headers)
-                wait_s = rate_wait if rate_wait is not None else 2 ** (attempt + 1)
-                time.sleep(wait_s)
-                continue
-
-            if status in (403, 429):
-                # Check if rate limit wait is excessive even on last attempt
-                _compute_rate_limit_wait(resp_headers)
-
-            raise GitHubAPIError(f"GitHub API HTTP {status} for {url}") from None
-        except urllib.error.URLError as exc:
-            if attempt < max_retries - 1:
-                time.sleep(2 ** (attempt + 1))
-                continue
-            raise GitHubAPIError(
-                f"Network error contacting GitHub API: {exc.reason}"
-            ) from None
-
-    raise GitHubAPIError(f"Exhausted retries for {url}")
-
-
-def _parse_next_link(link_header: str | None) -> str | None:
-    if not link_header:
-        return None
-    for part in link_header.split(","):
-        sections = [s.strip() for s in part.split(";")]
-        if len(sections) >= 2 and sections[1] == 'rel="next"':
-            return sections[0].lstrip("<").rstrip(">")
-    return None
+    return _shared_request_json(
+        url,
+        username=USERNAME,
+        max_retries=max_retries,
+        max_wait=MAX_RATE_LIMIT_WAIT_SECONDS,
+    )
 
 
 def fetch_forked_repos_count(username: str) -> int:
@@ -492,10 +425,7 @@ def main() -> int:
         return 1
 
     svg_content = render_svg(metrics, USERNAME)
-    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = OUTPUT_PATH.with_suffix(".svg.tmp")
-    tmp_path.write_text(svg_content, encoding="utf-8")
-    tmp_path.replace(OUTPUT_PATH)
+    atomic_write_text(OUTPUT_PATH, svg_content)
 
     print(
         "Updated OSS dashboard:",

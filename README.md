@@ -107,15 +107,7 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=default&hide_border=true&title_color=6D28D9&icon_color=7C3AED&text_color=1F2937" />
-  <img width="48%" align="top" alt="DevByPurva GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=DevByPurva&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&icon_color=A78BFA&text_color=E5E7EB" />
-</picture><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&text_color=E5E7EB" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=default&hide_border=true&title_color=6D28D9&text_color=1F2937" />
-  <img width="48%" align="top" alt="DevByPurva Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevByPurva&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D0014&title_color=C4B5FD&text_color=E5E7EB" />
-</picture>
+<img width="48%" align="top" alt="DevByPurva GitHub Stats" src="./assets/github-stats.svg" /><img width="48%" align="top" alt="DevByPurva Most Used Languages" src="./assets/top-langs.svg" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DevByPurva&theme=midnight-purple&hide_border=true&background=0D0014&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF" />
@@ -135,7 +127,6 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 ## Currently Exploring
 
 - **Agentic AI**, multi-agent systems, and advanced RAG architectures.
-- **Cybersecurity** and post-quantum cryptography.
 - **Scalable backend engineering**, distributed systems, and system design.
 - **Cloud-native development**, DevSecOps, and CI/CD automation.
 - **Open-source development** and **GSoC 2027** preparation.
