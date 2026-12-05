@@ -107,8 +107,6 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 
 <div align="center">
 
-<img width="48%" align="top" alt="DevByPurva GitHub Stats" src="./assets/github-stats.svg" /><img width="48%" align="top" alt="DevByPurva Most Used Languages" src="./assets/top-langs.svg" />
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DevByPurva&theme=midnight-purple&hide_border=true&background=0D0014&ring=A78BFA&fire=C084FC&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=9CA3AF" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DevByPurva&theme=default&hide_border=true&ring=7C3AED&fire=6D28D9&currStreakLabel=6D28D9&sideLabels=4B5563" />

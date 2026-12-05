@@ -31,39 +31,19 @@ jobs:
         run: python -m unittest discover -s tests -v
 
       - name: Generate Open Source Dashboard SVG
-        id: oss_dashboard
-        continue-on-error: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: DevByPurva
         run: python scripts/update_oss_dashboard.py
 
-      - name: Generate Profile Stats & Languages SVGs
-        id: profile_stats
-        continue-on-error: true
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_USERNAME: DevByPurva
-        run: python scripts/update_profile_stats.py
-
-      - name: Commit and push updated SVGs
+      - name: Commit and push updated dashboard
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in assets/oss-dashboard.svg assets/github-stats.svg assets/top-langs.svg; do
-            if [ -f "$f" ]; then
-              git add "$f"
-            fi
-          done
+          git add assets/oss-dashboard.svg
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
             git commit -m "chore: update open source contribution dashboard"
             git push origin HEAD:main
           fi
-
-      - name: Fail if any SVG generator failed
-        if: steps.oss_dashboard.outcome == 'failure' || steps.profile_stats.outcome == 'failure'
-        run: |
-          echo "oss_dashboard=${{ steps.oss_dashboard.outcome }} profile_stats=${{ steps.profile_stats.outcome }}" >&2
-          exit 1
