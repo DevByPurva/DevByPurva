@@ -107,7 +107,7 @@
       <path d="M5.45 5.154A4.25 4.25 0 0 0 9.25 7.5h1.378a2.251 2.251 0 1 1 0 1.5H9.25A5.734 5.734 0 0 1 5 7.123v3.505a2.25 2.25 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.95-.218ZM4.25 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm8.5-4.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM5 3.25a.75.75 0 1 0 0 .005V3.25Z"/>
     </g>
     <text x="502" y="105" class="card-label">Pull Requests Merged</text>
-    <text x="476" y="148" class="card-value">7</text>
+    <text x="476" y="148" class="card-value">8</text>
   </g>
   <g class="card-group" style="animation-delay: 0.24s;">
     <rect x="674" y="74" width="200" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#FBBF24" stroke-opacity="0.35" stroke-width="1.2" />
@@ -116,7 +116,7 @@
       <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
     </g>
     <text x="718" y="105" class="card-label">Open Pull Requests</text>
-    <text x="692" y="148" class="card-value">3</text>
+    <text x="692" y="148" class="card-value">2</text>
   </g>
   <g class="card-group" style="animation-delay: 0.32s;">
     <rect x="26" y="186" width="272" height="96" rx="12" ry="12" fill="url(#card-bg)" stroke="#F472B6" stroke-opacity="0.35" stroke-width="1.2" />
@@ -143,10 +143,10 @@
       <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
     </g>
     <text x="646" y="217" class="card-label">PR Merge Rate</text>
-    <text x="620" y="260" class="card-value">70.0%</text>
+    <text x="620" y="260" class="card-value">80.0%</text>
   </g>
 
   <!-- Footer -->
   <text x="26" y="306" class="footer-text">Public external repositories only (own repositories excluded)</text>
-  <text x="874" y="306" text-anchor="end" class="footer-text">Last updated: 2026-12-15 UTC</text>
+  <text x="874" y="306" text-anchor="end" class="footer-text">Last updated: 2026-12-16 UTC</text>
 </svg>
