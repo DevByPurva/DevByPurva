@@ -99,6 +99,8 @@ My interests span **Agentic AI**, **cybersecurity**, **backend engineering**, an
 > **Philosophy:** *Understand deeply. Build thoughtfully. Test thoroughly. Contribute consistently.*<br />
 > **Personal Goal:** One meaningful merged pull request every week.
 
+[![qikly task contributor](https://img.shields.io/badge/qikly-task_contributor-2b8f95)](https://qikly.com/?ref=contributor)
+
 <div align="center">
   <img src="./assets/oss-dashboard.svg" alt="Open Source Contribution Dashboard for DevByPurva" width="100%" />
 </div>
